@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#0f172a"/>
+  <g transform="translate(256,256) rotate(-45)">
+    <rect x="-15" y="-150" width="30" height="250" rx="10" fill="#f59e0b"/>
+    <path d="M-90,-150 L90,-150 L110,-110 L-110,-110 Z" fill="#fbbf24"/>
+    <rect x="-80" y="-90" width="160" height="30" rx="8" fill="#d97706"/>
+  </g>
+  <text x="256" y="460" text-anchor="middle" fill="#f59e0b" font-size="50" font-weight="bold" font-family="Arial">KM</text>
+</svg>
