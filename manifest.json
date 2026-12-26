@@ -11,16 +11,10 @@
   "dir": "rtl",
   "icons": [
     {
-      "src": "https://api.dicebear.com/7.x/shapes/png?seed=khwaja-mining-pro&backgroundColor=0f172a&shape1Color=f59e0b&shape2Color=d97706&shape3Color=fbbf24&size=192",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "https://api.dicebear.com/7.x/shapes/png?seed=khwaja-mining-pro&backgroundColor=0f172a&shape1Color=f59e0b&shape2Color=d97706&shape3Color=fbbf24&size=512",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
+      "src": "/khwaja-mining-/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
     }
   ]
 }
